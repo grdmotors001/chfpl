@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EMI Calculator - Capital Hind Finance</title><link rel="stylesheet" href="css/style.css"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7A1730"><link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="images/icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="images/icons/favicon-16.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Capital Hind"></head><body>
+<div class="top-bar"><div class="container"><span>credit@chfpl.com | 011-45875295 | 6 States</span></div></div>
+<nav class="navbar"><div class="container nav-inner">
+<div class="logo"><img src="images/logo.png" alt="Capital Hind Finance" class="brand-logo"></div>
+<div class="hamburger">☰</div>
+<div class="nav-links">
+<a href="index.html" class="">Home</a>
+<a href="about.html" class="">About Us</a>
+<a href="loan-details.html" class="">Loan Details</a>
+<a href="emi-calculator.html" class="active">EMI Calculator</a>
+<a href="contact.html" class="">Contact Us</a>
+<a href="index.html#payment" class="btn btn-primary" style="margin-left:8px">Pay EMI</a>
+
+</div></div></nav>
+<section class="section"><div class="container"><h2 class="h2">EMI Calculator</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px"><div class="card emi-card"><div class="field"><label>Loan Amount <span id="emiAmountOut">₹5,00,000</span></label><input type="range" id="emiAmount" min="50000" max="2000000" step="10000" value="500000"></div><div class="field"><label>Interest Rate <span id="emiRateOut">14%</span></label><input type="range" id="emiRate" min="8" max="24" step="0.5" value="14"></div><div class="field"><label>Tenure Years <span id="emiTenOut">3 years</span></label><input type="range" id="emiTenure" min="1" max="7" step="1" value="3"></div><div class="emi-result"><div>Monthly EMI</div><div class="big" id="emiMonthly">₹17,094</div><div style="margin-top:8px;font-size:12px"><span>Total: <b id="emiTotal"></b></span> | <span>Interest: <b id="emiInterest"></b></span></div></div></div><div class="card"><h3>How EMI Works</h3><p class="muted" style="font-size:14px">EMI = P×r×(1+r)^n / [(1+r)^n-1] where P=Principal, r=monthly rate, n=months. Our calculator uses reducing balance.</p><h3 style="margin-top:16px">Tips</h3><ul class="muted" style="font-size:14px;margin-left:16px"><li>Shorter tenure = less interest, higher EMI</li><li>Prepayment allowed after 6 months (charges apply)</li><li>UPI payment has zero gateway fee</li></ul><a href="index.html#payment" class="btn btn-orange" style="margin-top:16px;width:100%;justify-content:center">Pay EMI Now</a></div></div></div></section>
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div style="margin-bottom:14px"><img src="images/logo.png" style="height:72px;background:#fff;border-radius:12px;padding:8px 14px"></div><p style="color:#FFD8C2;font-size:13px;max-width:32ch">Right from incorporation engaged in core fund based activities of financing automobiles & allied primarily in Priority Sector. Small ticket vehicle loans against hypothecation of commercial vehicles mainly 3-wheelers on clean fuels/electricity.</p></div>
+<div><h4 style="color:#fff;margin-bottom:10px">Company</h4><p><a href="about.html">About Us</a></p><p><a href="loan-details.html">Loan Details</a></p><p><a href="emi-calculator.html">EMI Calculator</a></p><p><a href="contact.html">Contact</a></p></div>
+<div><h4 style="color:#fff;margin-bottom:10px">Products</h4><p>Commercial Vehicle Loan</p><p>E-Rickshaw / EV 3-Wheeler</p><p>Loan Against Property</p><p>Plant & Machinery Loan</p></div>
+<div><h4 style="color:#fff;margin-bottom:10px">Legal</h4><p><a href="privacy-policy.html">Privacy Policy</a></p><p><a href="terms-conditions.html">Terms & Conditions</a></p><p><a href="refund-policy.html">Refund & Cancellation</a></p><p><a href="index.html#payment">Pay EMI</a></p></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Capital Hind Finance Private Limited. All rights reserved.</span><span>Secure Payments: Razorpay, UPI, Netbanking</span></div>
+</div></footer>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="js/main.js"></script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>
