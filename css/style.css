@@ -62,6 +62,10 @@ ul{margin:0;padding:0}
 .nav-links a.staff-login{font-size:11px;font-weight:700;color:var(--ink-soft);opacity:.65;border-left:1px solid var(--line);padding-left:14px;margin-left:2px}
 .nav-links a.staff-login:hover{opacity:1;color:var(--maroon)}
 .hamburger{display:none;font-size:22px;cursor:pointer;color:var(--maroon)}
+.nav-cta{display:flex;align-items:center;gap:10px;margin-left:18px;padding-left:18px;border-left:1px solid var(--line)}
+.nav-cta .btn{padding:9px 16px;font-size:13px}
+.nav-cta .btn-staff{background:var(--surface);color:var(--ink-soft);border:1.5px solid var(--line);opacity:.85}
+.nav-cta .btn-staff:hover{opacity:1;border-color:var(--maroon);color:var(--maroon)}
 
 /* ---------- Buttons ---------- */
 .btn{
@@ -224,6 +228,8 @@ ul{margin:0;padding:0}
   }
   .nav-links.open{display:flex}
   .hamburger{display:block}
+  .nav-cta{flex-direction:column;align-items:stretch;width:100%;margin-left:0;padding-left:0;border-left:none;border-top:1px solid var(--line);padding-top:14px}
+  .nav-cta .btn{width:100%}
   .h1{font-size:30px}
   .grid-4{grid-template-columns:1fr}
   .grid-3{grid-template-columns:1fr}

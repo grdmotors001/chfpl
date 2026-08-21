@@ -21,6 +21,17 @@ document.addEventListener("DOMContentLoaded", function(){
   }
   initEmiCalculator();
   initPayment();
+
+  // ---------- Customer login buttons (Pay EMI / My Account) ----------
+  // TODO: Customer login portal is not built yet. Once live, replace the
+  // ".customer-login-pending" hrefs (currently "#") in every HTML page's
+  // .nav-cta block with the real customer login URL and remove this handler.
+  document.querySelectorAll(".customer-login-pending").forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault();
+      alert("Customer login portal is launching soon. Please check back shortly.");
+    });
+  });
 });
 
 // ---------- EMI calculator (works on any page containing the sliders) ----------
