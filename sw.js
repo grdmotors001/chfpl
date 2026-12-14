@@ -3,7 +3,7 @@
 // Portal pages (dealer, fe, admin, customer) are session-based and always
 // fetched fresh from the network — they are intentionally NOT cached.
 
-const CACHE_NAME = 'chf-shell-v1';
+const CACHE_NAME = 'chf-shell-v2';
 const SHELL_ASSETS = [
   '/index.html',
   '/about.html',
